@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SynthLearn | O Futuro do Aprendizado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="dark">
+    <header>
+        <div class="logo">SynthLearn</div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="assessment.html">Avaliação IA</a>
+            <a href="register.html" class="cta-button">Começar Agora</a>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Alternar Tema">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Sua Trilha, Sua Velocidade.</h1>
+            <p>O SynthLearn utiliza o poder do **Google Gemini** para criar um currículo 100% otimizado para suas habilidades e lacunas de conhecimento.</p>
+            <a href="assessment.html" class="cta-button large">Faça Sua Avaliação de IA</a>
+        </section>
+
+        <section class="features">
+            <div class="feature-card">
+                <h2>Análise Preditiva</h2>
+                <p>Nossa IA identifica fraquezas ocultas e transforma seus pontos fracos em expertise em tempo recorde.</p>
+            </div>
+            <div class="feature-card">
+                <h2>Caminho Acelerado</h2>
+                <p>Pule o que você já sabe. A trilha personalizada garante que cada minuto de estudo seja valioso.</p>
+            </div>
+            <div class="feature-card">
+                <h2>Conteúdo Moderno</h2>
+                <p>Foco total em **Front-end (React/Next.js)**, **Back-end Serverless** e **DevOps (Kubernetes)**.</p>
+            </div>
+        </section>
+
+        <section class="about">
+            <h2>Por que SynthLearn?</h2>
+            <p>Em um mercado que exige adaptabilidade, o aprendizado estático não é suficiente. Nós garantimos que você se prepare não apenas para o presente, mas para o futuro da engenharia de software.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 SynthLearn. Powered by Google Gemini.</p>
+    </footer>
+
+    <div id="chatbot-container" class="chatbot-container hidden">
+        <div id="chatbot-header" class="chatbot-header">
+            SynthBot (IA Real)
+            <button onclick="toggleChatbot()">X</button>
+        </div>
+        <div id="chatbot-messages" class="chatbot-messages">
+            <div class="message bot">Olá! Eu sou o SynthBot, seu assistente de IA. Posso responder perguntas sobre a personalização do seu curso ou nossa tecnologia.</div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbot-input" placeholder="Pergunte algo...">
+            <button onclick="sendMessage()">Enviar</button>
+        </div>
+    </div>
+    <button id="chatbot-toggle-button" class="chatbot-toggle-button" onclick="toggleChatbot()">🤖</button>
+
+    <script src="app.js"></script>
+</body>
+</html>

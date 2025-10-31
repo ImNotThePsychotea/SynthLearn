@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação SynthLearn | IA Personalizada</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="dark">
+    <header>
+        <div class="logo">SynthLearn</div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="assessment.html">Avaliação IA</a>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Alternar Tema">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <div class="assessment-container">
+            <h1>Avaliação de Personalização por IA</h1>
+            <p>Responda a estas 15 perguntas para que o motor **Gemini** identifique seu nível e crie sua trilha de aprendizado ideal. Seja honesto para garantir a precisão.</p>
+
+            <form id="assessment-form">
+                
+                <div class="assessment-question">
+                    <h3>Q1. Qual é o propósito principal do Hook `useEffect` no React?</h3>
+                    <div class="assessment-options">
+                        <label>
+                            <input type="radio" name="q1" value="a_q1" required>
+                            <span>Substituir a sintaxe de classes em componentes.</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q1" value="b_q1">
+                            <span>Gerenciar efeitos colaterais (side effects) como chamadas de API ou manipulação direta do DOM.</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q1" value="c_q1">
+                            <span>Apenas criar estado dentro de componentes funcionais.</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="assessment-question">
+                    <h3>Q2. Qual característica principal torna o Node.js eficiente para I/O em tempo real?</h3>
+                    <div class="assessment-options">
+                        <label>
+                            <input type="radio" name="q2" value="a_q2" required>
+                            <span>Sua execução multi-threaded síncrona.</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q2" value="b_q2">
+                            <span>Sua arquitetura single-threaded e não-bloqueante (assíncrona).</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q2" value="c_q2">
+                            <span>O uso da linguagem Python em seu core.</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="assessment-question">
+                    <h3>Q3. Qual comando Docker é usado para construir uma imagem a partir de um Dockerfile?</h3>
+                    <div class="assessment-options">
+                        <label>
+                            <input type="radio" name="q3" value="a_q3" required>
+                            <span>docker run</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q3" value="b_q3">
+                            <span>docker image</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q3" value="c_q3">
+                            <span>docker build</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="assessment-question">
+                    <h3>Q4. Qual é a principal vantagem do TypeScript sobre o JavaScript puro?</h3>
+                    <div class="assessment-options">
+                        <label>
+                            <input type="radio" name="q4" value="a_q4" required>
+                            <span>Adição de tipagem estática opcional, que detecta erros em tempo de compilação.</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q4" value="b_q4">
+                            <span>Permite a criação de aplicações mais rápidas em tempo de execução.</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q4" value="c_q4">
+                            <span>Suporte nativo a manipulação de banco de dados.</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="assessment-question">
+                    <h3>Q5. Em uma API RESTful, qual método HTTP é tipicamente usado para atualizar completamente um recurso existente?</h3>
+                    <div class="assessment-options">
+                        <label>
+                            <input type="radio" name="q5" value="a_q5" required>
+                            <span>GET</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q5" value="b_q5">
+                            <span>POST</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q5" value="c_q5">
+                            <span>PUT</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="assessment-question">
+                    <h3>Q6. Qual termo descreve a prática de integrar automaticamente o código a um repositório várias vezes ao dia?</h3>
+                    <div class="assessment-options">
+                        <label>
+                            <input type="radio" name="q6" value="a_q6" required>
+                            <span>Continuous Delivery (CD)</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q6" value="b_q6">
+                            <span>Continuous Integration (CI)</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q6" value="c_q6">
+                            <span>Git Flow</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="assessment-question">
+                    <h3>Q7. Qual das seguintes opções é um exemplo de banco de dados NoSQL (Não Relacional)?</h3>
+                    <div class="assessment-options">
+                        <label>
+                            <input type="radio" name="q7" value="a_q7" required>
+                            <span>PostgreSQL</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q7" value="b_q7">
+                            <span>MySQL</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q7" value="c_q7">
+                            <span>MongoDB</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="assessment-question">
+                    <h3>Q8. Qual propriedade CSS é usada para flexibilizar o layout de elementos em uma única dimensão?</h3>
+                    <div class="assessment-options">
+                        <label>
+                            <input type="radio" name="q8" value="a_q8" required>
+                            <span>grid</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q8" value="b_q8">
+                            <span>flexbox</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q8" value="c_q8">
+                            <span>position</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="assessment-question">
+                    <h3>Q9. O que significa o termo "Serverless" no desenvolvimento de Back-end (excluindo a parte de 'Front-end' do termo)?</h3>
+                    <div class="assessment-options">
+                        <label>
+                            <input type="radio" name="q9" value="a_q9" required>
+                            <span>O código Front-end não precisa de um servidor.</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q9" value="b_q9">
+                            <span>A infraestrutura de servidor é totalmente gerenciada pelo provedor de cloud (como AWS Lambda ou Google Cloud Functions).</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q9" value="c_q9">
+                            <span>O uso exclusivo de máquinas virtuais (VMs).</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="assessment-question">
+                    <h3>Q10. O que é a Geração Estática de Sites (SSG) no contexto do Next.js?</h3>
+                    <div class="assessment-options">
+                        <label>
+                            <input type="radio" name="q10" value="a_q10" required>
+                            <span>Renderizar a página no lado do cliente a cada requisição.</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q10" value="b_q10">
+                            <span>Renderizar o HTML da página no servidor a cada requisição.</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q10" value="c_q10">
+                            <span>Construir e pré-renderizar o HTML em tempo de build, servindo arquivos estáticos.</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="assessment-question">
+                    <h3>Q11. No Kubernetes, o que é um "Pod"?</h3>
+                    <div class="assessment-options">
+                        <label>
+                            <input type="radio" name="q11" value="a_q11" required>
+                            <span>Uma máquina virtual individual que hospeda todo o cluster.</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q11" value="b_q11">
+                            <span>A menor unidade implantável, que contém um ou mais containers compartilhando recursos.</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q11" value="c_q11">
+                            <span>Um sistema de gerenciamento de repositórios de código.</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="assessment-question">
+                    <h3>Q12. Qual é o principal benefício de usar JWT (JSON Web Tokens) para autenticação?</h3>
+                    <div class="assessment-options">
+                        <label>
+                            <input type="radio" name="q12" value="a_q12" required>
+                            <span>Não requer um banco de dados de sessão, sendo stateless e escalável.</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q12" value="b_q12">
+                            <span>Permite que o Front-end armazene o banco de dados.</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q12" value="c_q12">
+                            <span>Protege contra ataques de Cross-Site Scripting (XSS).</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="assessment-question">
+                    <h3>Q13. Em termos de performance web, o que o "Tree Shaking" faz?</h3>
+                    <div class="assessment-options">
+                        <label>
+                            <input type="radio" name="q13" value="a_q13" required>
+                            <span>Garante que o código seja compatível com navegadores antigos.</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q13" value="b_q13">
+                            <span>Remove código JavaScript não utilizado do pacote final (bundle), diminuindo o tamanho.</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q13" value="c_q13">
+                            <span>Otimiza a renderização de imagens.</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="assessment-question">
+                    <h3>Q14. Qual ferramenta é comumente usada para coletar e visualizar métricas de sistemas e containers?</h3>
+                    <div class="assessment-options">
+                        <label>
+                            <input type="radio" name="q14" value="a_q14" required>
+                            <span>Postman</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q14" value="b_q14">
+                            <span>Prometheus e Grafana</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q14" value="c_q14">
+                            <span>npm</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="assessment-question">
+                    <h3>Q15. Qual é o papel de um cache de memória (ex: Redis) em uma arquitetura de Back-end escalável?</h3>
+                    <div class="assessment-options">
+                        <label>
+                            <input type="radio" name="q15" value="a_q15" required>
+                            <span>Armazenar o código-fonte da aplicação Back-end.</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q15" value="b_q15">
+                            <span>Reduzir a latência e a carga no banco de dados principal, armazenando dados frequentemente acessados.</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="q15" value="c_q15">
+                            <span>Gerenciar as dependências do projeto.</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div id="feedback-ia">
+                    🤖 O motor Gemini está analisando suas respostas para gerar sua trilha de aprendizado...
+                </div>
+                
+                <button type="submit" id="submit-assessment" class="cta-button large">Gerar Minha Trilha Personalizada</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 SynthLearn. Powered by Google Gemini.</p>
+    </footer>
+
+    <script src="auth.js"></script> 
+    <script src="app.js"></script>
+    
+    <script>
+        document.getElementById('assessment-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            document.getElementById('feedback-ia').style.display = 'block';
+            document.getElementById('submit-assessment').disabled = true;
+
+            // Coleta de todas as respostas...
+            const form = e.target;
+            const answers = {};
+            form.querySelectorAll('input[type="radio"]').forEach(radio => {
+                if (radio.checked) {
+                    answers[radio.name] = radio.value;
+                }
+            });
+
+            // *** PLACEHOLDER DO URL DA API DE AVALIAÇÃO CORRIGIDO ***
+            // SUBSTITUA por sua URL REAL do Google Cloud Functions (generateTrack)
+            const API_URL = 'https://ai-backend-temp.cloudfunctions.net/generateTrack'; 
+
+            try {
+                const response = await fetch(API_URL, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ answers: answers }) // Envia as 15 respostas
+                });
+
+                const data = await response.json();
+
+                if (response.ok) {
+                    // Exibe a resposta estruturada da IA
+                    const resultMessage = `Sucesso! Sua trilha gerada pela IA:\n\nFocos Fortes: ${data.strength.join(', ')}\nFocos de Reforço: ${data.weakness.join(', ')}\n\nPlano: ${data.plan}\n\nRedirecionando para o cadastro.`;
+                    alert(resultMessage);
+                    window.location.href = 'register.html';
+                } else {
+                    alert(`Erro ao gerar trilha: ${data.error}`);
+                }
+
+            } catch (error) {
+                // Erro de conexão de rede - será comum até que a URL REAL seja inserida
+                alert("Erro de conexão de rede com o servidor de IA. O servidor Serverless pode não estar ativo.");
+                console.error('Erro de rede:', error);
+            } finally {
+                document.getElementById('feedback-ia').style.display = 'none';
+                document.getElementById('submit-assessment').disabled = false;
+            }
+        });
+    </script>
+</body>
+</html>
